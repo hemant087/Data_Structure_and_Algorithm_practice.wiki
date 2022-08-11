@@ -1,0 +1,1 @@
+Welcome to the Data_Structure_and_Algorithm_practice wiki!
